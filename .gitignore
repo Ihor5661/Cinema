@@ -1,52 +1,74 @@
-# Prerequisites
-*.d
+## OS cruft
+.DS_Store
+Thumbs.db
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+## Visual Studio / Solution user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
-# Linker output
-*.ilk
-*.map
-*.exp
+## Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
 
-# Precompiled Headers
-*.gch
-*.pch
+## Test artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.coverage
+CoverageResults/
+coverage*/
+BenchmarkDotNet.Artifacts/
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
+## Coverlet
+.coverlet/
+**/coverage*.json
+**/coverage*.xml
+**/coverage*.info
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
+## NuGet (keep if you don't publish packages)
+*.nupkg
+*.snupkg
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+## Rider / ReSharper
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.Rider/
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+## VS Code workspace (keep common sharable files)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+## Publish / artifacts
+publish/
+artifacts/
+
+## ASP.NET Core appsettings
+appsettings.*.local.json
+appsettings.Local.json
+
+## Env files / secrets
+.env
+.env.*.local
+*.secret.*
+
+## NCrunch
+*.ncrunch*
+_NCrunch_*
+.*crunch*.local.xml
+
+## Profiling / diagnostics
+*.psess
+*.vsp
+*.vspx
+*.dmp
+Dumps/
